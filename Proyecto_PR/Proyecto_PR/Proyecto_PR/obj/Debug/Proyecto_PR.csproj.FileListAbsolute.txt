@@ -25,3 +25,12 @@ C:\Users\Josue\OneDrive\Documentos\Borrador\Paint\Proyecto_Final\Proyecto_PR (1)
 C:\Users\Josue\OneDrive\Documentos\Borrador\Paint\Proyecto_Final\Proyecto_PR (1)\Proyecto_PR\Proyecto_PR\obj\Debug\Proyecto_PR.csproj.CoreCompileInputs.cache
 C:\Users\Josue\OneDrive\Documentos\Borrador\Paint\Proyecto_Final\Proyecto_PR (1)\Proyecto_PR\Proyecto_PR\obj\Debug\Proyecto_PR.exe
 C:\Users\Josue\OneDrive\Documentos\Borrador\Paint\Proyecto_Final\Proyecto_PR (1)\Proyecto_PR\Proyecto_PR\obj\Debug\Proyecto_PR.pdb
+C:\Users\Josue\Documents\GitHub\Proyecto_Paint\Proyecto_PR\Proyecto_PR\Proyecto_PR\bin\Debug\Proyecto_PR.exe.config
+C:\Users\Josue\Documents\GitHub\Proyecto_Paint\Proyecto_PR\Proyecto_PR\Proyecto_PR\bin\Debug\Proyecto_PR.exe
+C:\Users\Josue\Documents\GitHub\Proyecto_Paint\Proyecto_PR\Proyecto_PR\Proyecto_PR\bin\Debug\Proyecto_PR.pdb
+C:\Users\Josue\Documents\GitHub\Proyecto_Paint\Proyecto_PR\Proyecto_PR\Proyecto_PR\obj\Debug\Proyecto_PR.csproj.AssemblyReference.cache
+C:\Users\Josue\Documents\GitHub\Proyecto_Paint\Proyecto_PR\Proyecto_PR\Proyecto_PR\obj\Debug\Proyecto_PR.Properties.Resources.resources
+C:\Users\Josue\Documents\GitHub\Proyecto_Paint\Proyecto_PR\Proyecto_PR\Proyecto_PR\obj\Debug\Proyecto_PR.csproj.GenerateResource.cache
+C:\Users\Josue\Documents\GitHub\Proyecto_Paint\Proyecto_PR\Proyecto_PR\Proyecto_PR\obj\Debug\Proyecto_PR.csproj.CoreCompileInputs.cache
+C:\Users\Josue\Documents\GitHub\Proyecto_Paint\Proyecto_PR\Proyecto_PR\Proyecto_PR\obj\Debug\Proyecto_PR.exe
+C:\Users\Josue\Documents\GitHub\Proyecto_Paint\Proyecto_PR\Proyecto_PR\Proyecto_PR\obj\Debug\Proyecto_PR.pdb
